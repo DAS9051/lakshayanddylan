@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dylan and Lakshay Pizza Reviews</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-neutral-50 text-neutral-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-10 border-b bg-white/80 backdrop-blur">
+      <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
+        <h1 class="text-2xl font-extrabold tracking-tight">
+          Dylan and Lakshay Pizza Reviews
+        </h1>
+        <nav class="hidden items-center gap-6 text-sm sm:flex">
+          <a href="#reviews" class="hover:underline">Reviews</a>
+          <a href="#about" class="hover:underline">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="mx-auto max-w-5xl px-4 pt-10">
+      <div class="rounded-3xl border bg-gradient-to-br from-orange-50 to-amber-100 p-6 shadow-sm">
+        <h2 class="text-3xl font-extrabold">One Slice at a Time 🍕</h2>
+        <p class="mt-2 max-w-prose text-neutral-700">
+          Honest, Toronto-based pizza reviews by Dylan and Lakshay.
+        </p>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="mx-auto max-w-5xl px-4 py-8">
+      <div class="mb-4 flex items-center justify-between">
+        <h3 class="text-xl font-semibold">Latest Review</h3>
+      </div>
+
+      <!-- Single Review Card -->
+      <article class="overflow-hidden rounded-2xl border bg-white shadow-sm">
+        <div class="flex flex-col gap-5 p-5 sm:flex-row">
+          <!-- Photo -->
+          <div class="sm:w-1/3">
+            <img src="Brook.jpg" alt="North of Brooklyn Pizzeria" class="aspect-[4/3] w-full rounded-xl object-cover" />
+          </div>
+
+          <!-- Text content -->
+          <div class="sm:flex-1">
+            <div class="flex items-start justify-between gap-3">
+              <h4 class="text-lg font-bold">North of Brooklyn Pizzeria</h4>
+              <span class="inline-flex shrink-0 items-center rounded-full bg-amber-100 px-2 py-1 text-xs font-medium text-amber-900">Review pending</span>
+            </div>
+            <p class="mt-3 text-neutral-700">
+              We’re still writing up our thoughts. Check back soon for crust,
+              sauce, cheese, vibe, and value ratings.
+            </p>
+
+            <!-- Placeholder ratings row -->
+            <ul class="mt-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-3">
+              <li class="flex items-center gap-2 text-neutral-700"><span class="h-2 w-2 rounded-full bg-neutral-300"></span> Crust — tbd</li>
+              <li class="flex items-center gap-2 text-neutral-700"><span class="h-2 w-2 rounded-full bg-neutral-300"></span> Sauce — tbd</li>
+              <li class="flex items-center gap-2 text-neutral-700"><span class="h-2 w-2 rounded-full bg-neutral-300"></span> Cheese — tbd</li>
+              <li class="flex items-center gap-2 text-neutral-700"><span class="h-2 w-2 rounded-full bg-neutral-300"></span> Vibe — tbd</li>
+              <li class="flex items-center gap-2 text-neutral-700"><span class="h-2 w-2 rounded-full bg-neutral-300"></span> Value — tbd</li>
+              <li class="flex items-center gap-2 text-neutral-700"><span class="h-2 w-2 rounded-full bg-neutral-300"></span> Overall — tbd</li>
+            </ul>
+
+            <!-- Notes box for later -->
+            <div class="mt-5 rounded-xl border bg-neutral-50 p-3 text-sm text-neutral-600">
+              <strong class="font-semibold">Notes:</strong> add quick impressions here (slice style, location, price, lineup, etc.).
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mx-auto max-w-5xl px-4 pb-12">
+      <h3 class="text-xl font-semibold">About</h3>
+      <p class="mt-2 max-w-prose text-neutral-700">
+        Dylan and Lakshay are two friends hunting for the best slices around Toronto. Ratings are from 0 to 10 with decimals, because the decimals matter.
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t">
+      <div class="mx-auto max-w-5xl px-4 py-6 text-sm text-neutral-500">
+        © <script>document.write(new Date().getFullYear());</script> Dylan and Lakshay Pizza Reviews • Toronto, Canada
+      </div>
+    </footer>
+  </body>
+</html>
